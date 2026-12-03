@@ -22,28 +22,27 @@ próxima fatura.
 Você só descobre que gastou demais quando a fatura chega. Nesse ponto não dá
 mais para mudar nada.
 
-Planilha registra o passado, e a decisão que importa é sobre o futuro: *dá para
-comprar isso agora?* Para responder, é preciso saber o que já está comprometido
-— as parcelas que ainda vão cair, a assinatura que renova dia 12, a compra do
-dia 28 que só aparece na fatura de dois meses à frente.
+Planilha registra o passado. Falta ver o que já está comprometido: as parcelas
+que ainda vão cair, a assinatura que renova dia 12, a compra do dia 28 que pode
+ir para a fatura de dois meses à frente. O app mostra o que já se sabe e o que
+ainda vem. Quem decide é você.
 
 ### Como funciona
 
-Cadastro manual das contas e cartões, ou importação do extrato em **OFX e CSV**,
-do jeito que o seu banco já exporta. Faturas calculadas pelo ciclo real de cada
-cartão. Recorrências e parcelas projetadas para o futuro. Orçamento por
+Você cadastra as contas e os cartões. Os registros entram à mão ou pelo extrato
+do banco, em **OFX ou CSV**. Cada compra no cartão vai para a fatura pelo ciclo
+daquele cartão. Recorrências e parcelas aparecem antes de chegar. Limites por
 categoria.
 
-**Sem conectar ao banco.** Não pedimos senha, não temos acesso à sua conta, e
-não há nada para invadir.
+**Sem conectar ao banco.** Não pedimos a senha do seu banco e não temos acesso à
+sua conta.
 
-**Sem anúncios e sem venda de dados.** O modelo é assinatura — é a única forma
-de o produto trabalhar para quem usa, e não para um anunciante.
+**Sem anúncios e sem venda de dados.**
 
 ### Estágio
 
-Em construção. O beta abre em breve, gratuito para quem estiver na lista de
-espera.
+Em construção. O beta abre em breve, por convite. Quem está na lista de espera
+recebe o convite primeiro.
 
 **[Entre na lista → financeirum.com.br](https://financeirum.com.br)**
 
